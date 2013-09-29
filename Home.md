@@ -4,8 +4,7 @@ Firstly, you need to extend your activity from **FragmentActivity** or derived. 
 
 In order not to lose dialog's listener, check _savedInstanceState_ and set **OnAmbilWarnaListener** listener on a fetched dialog.
 
-
-public class MainActivity extends FragmentActivity implements OnAmbilWarnaListener {
+`public class MainActivity extends FragmentActivity implements OnAmbilWarnaListener {
     private Button mButton;
     private static int mColor = 0;
 
@@ -57,4 +56,4 @@ public class MainActivity extends FragmentActivity implements OnAmbilWarnaListen
 
         fragment.show(ft, "color_picker_dialog");
     }
-}
+}`
