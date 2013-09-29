@@ -1,8 +1,8 @@
 ## How to use new android-color-picker
 
-Firstly, you need to extend your activity from **FragmentActivity** or derived. Secondly, whether with a class variable or using **implements** on your class, you have to add OnAmbilWarnaListener in order to receive dialog's Cancel and OK events.
+Firstly, you need to extend your activity from **FragmentActivity** or derived. Secondly, whether with a class variable or using **implements** on your class, you have to add **OnAmbilWarnaListener ** in order to receive dialog's _Cancel _and _OK _events.
 
-In order not to lose dialog's listener, check _savedInstanceState_ and set OnAmbilWarnaListener listener on a fetched dialog.
+In order not to lose dialog's listener, check _savedInstanceState_ and set **OnAmbilWarnaListener ** listener on a fetched dialog.
 
 public class MainActivity extends FragmentActivity implements OnAmbilWarnaListener {
     private Button mButton;
